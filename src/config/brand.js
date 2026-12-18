@@ -1,0 +1,52 @@
+import localLogo from '../assets/brand/logo.png';
+
+export const BRAND_CONFIG = {
+  businessName: 'LEO Industrial',
+  shortDescriptor: 'Engineering & Manufacturing',
+  tagline: 'Engineered for Precision. Built for Performance.',
+  industry: 'Industrial Machinery Manufacturing',
+  officialLogoUrl: 'https://www.legendaryone.in/logo.png',
+  localLogoAsset: localLogo,
+  isDemonstration: true,
+  demonstrationBadge: 'Demonstration Portfolio Showcase',
+  demonstrationNotice:
+    'This is a demonstration website. Machinery models, technical specifications, manufacturing infrastructure, business statistics, engineering projects, team profiles and testimonials are illustrative.',
+  contact: {
+    address: 'Industrial Area, Your City, Tamil Nadu, India',
+    locationShort: 'Tamil Nadu, India',
+    phone: '+91 XXXXX XXXXX',
+    email: 'engineering@example.com',
+    hours: 'Mon–Sat, 9 AM–6 PM',
+    sundayHours: 'Sunday: Closed — demonstration only',
+  },
+  utilityHighlight: 'Industrial Machinery • Precision Engineering • Automation',
+  navigationLinks: [
+    { id: 'home', label: 'Home', href: '#home' },
+    { id: 'machinery', label: 'Machinery', href: '#machinery' },
+    { id: 'industries', label: 'Industries', href: '#industries' },
+    { id: 'capabilities', label: 'Capabilities', href: '#capabilities' },
+    { id: 'automation', label: 'Automation', href: '#automation' },
+    { id: 'about', label: 'About', href: '#about' },
+  ],
+  themeColors: {
+    graphiteBlack: '#101418',
+    industrialCharcoal: '#1C232B',
+    forgedSteel: '#343E48',
+    signalOrange: '#FF6B24',
+    burntOrange: '#C74712',
+    steelSilver: '#B8C2CC',
+    titaniumWhite: '#F5F7F9',
+    pureWhite: '#FFFFFF',
+    engineeringSlate: '#52616F',
+    precisionBlack: '#18212A',
+    blueprintGrey: '#DCE2E8',
+    lightSteel: '#E9EDF1',
+    midnightSteel: '#090D11',
+    safetyAmber: '#E9B949',
+  },
+  developerAttribution: {
+    prefix: 'Crafted By',
+    name: 'Legendary One',
+    url: 'https://www.legendaryone.in/',
+  },
+};

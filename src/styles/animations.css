@@ -1,0 +1,81 @@
+/* Controlled precision micro-interactions */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-reveal-1 {
+  animation: fadeSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-reveal-2 {
+  animation: fadeSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+}
+
+.hero-reveal-3 {
+  animation: fadeSlideUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 200ms both;
+}
+
+.hero-reveal-4 {
+  animation: fadeSlideUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) 260ms both;
+}
+
+.industrial-img-zoom {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .industrial-img-zoom {
+  transform: scale(1.03);
+}
+
+.arrow-nudge {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .arrow-nudge,
+button:hover .arrow-nudge,
+a:hover .arrow-nudge {
+  transform: translate(3px, -3px);
+}
+
+.arrow-nudge-right {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .arrow-nudge-right,
+button:hover .arrow-nudge-right,
+a:hover .arrow-nudge-right {
+  transform: translateX(4px);
+}
+
+/* Reduced motion guarantees */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-reveal-1,
+  .hero-reveal-2,
+  .hero-reveal-3,
+  .hero-reveal-4 {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .industrial-img-zoom,
+  .arrow-nudge,
+  .arrow-nudge-right,
+  [data-aos] {
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,87 @@
+:root {
+  /* Core Industrial Palette */
+  --color-graphite-black: #101418;
+  --color-industrial-charcoal: #1C232B;
+  --color-forged-steel: #343E48;
+  --color-signal-orange: #FF6B24;
+  --color-burnt-orange: #C74712;
+  --color-steel-silver: #B8C2CC;
+  --color-titanium-white: #F5F7F9;
+  --color-pure-white: #FFFFFF;
+  --color-engineering-slate: #52616F;
+  --color-precision-black: #18212A;
+  --color-blueprint-grey: #DCE2E8;
+  --color-light-steel: #E9EDF1;
+  --color-midnight-steel: #090D11;
+  --color-safety-amber: #E9B949;
+
+  /* Mandatory Legendary One Attribution Gradient */
+  --legendary-one-gradient: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Precision Border Radii */
+  --radius-btn: 5px;
+  --radius-panel: 6px;
+  --radius-surface: 8px;
+  --radius-media: 10px;
+
+  /* Layout Constraints */
+  --max-width-wide: 1536px;
+  --max-width-standard: 1320px;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+  font-family: var(--font-body);
+  background-color: var(--color-titanium-white);
+  color: var(--color-precision-black);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Skip to content accessibility control */
+.skip-to-content {
+  position: absolute;
+  top: -120px;
+  left: 16px;
+  z-index: 9999;
+  background-color: var(--color-signal-orange);
+  color: var(--color-graphite-black);
+  font-family: var(--font-display);
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: var(--radius-btn);
+  text-decoration: none;
+  transition: top 0.15s ease;
+}
+
+.skip-to-content:focus {
+  top: 16px;
+  outline: 2px solid var(--color-pure-white);
+  outline-offset: 2px;
+}
+
+/* Visible accessible focus ring across interactive elements */
+:focus-visible {
+  outline: 2px solid var(--color-signal-orange);
+  outline-offset: 3px;
+}
